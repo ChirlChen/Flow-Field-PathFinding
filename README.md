@@ -1,3 +1,5 @@
+
+
 # 流场寻路算法简单实现
 Flow field pathfinding algorithm implementation
 * key words: `OpenGl` `Dijkstra` `Flow Field` `Path Finding`<br>
@@ -28,7 +30,7 @@ Flow field pathfinding algorithm implementation
   
 * **算法步骤：**<br>
   1.初始化地图；<br>
-  2.使用Dijstra算法，从终点开始，逐一对最优的邻接节点计算路径，从而计算整张网格化地图上所有点到终点的最短路；<br>
+  2.使用Dijkstra算法，从终点开始，逐一对最优的邻接节点计算路径，从而计算整张网格化地图上所有点到终点的最短路；<br>
   3.根据最短路形成地图流场；<br>
 
 * **参考文章：**<br>
